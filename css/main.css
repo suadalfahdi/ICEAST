@@ -62,6 +62,7 @@ format("woff");font-weight:700;font-style:normal;font-display:swap}@font-face{fo
 @media (prefers-reduced-motion:reduce){.ub-open i,.cfr-notice-kicker i{animation:none}}
 
 /* Justify the descriptive text in the Aim and Scope and host institution sections. */
+p { text-align: justify; }
 .text-justified > div p { text-align: justify; }
 
 /* Keynote speakers: keep all five cards inline on wide screens. */
@@ -88,3 +89,56 @@ format("woff");font-weight:700;font-style:normal;font-display:swap}@font-face{fo
     grid-template-columns: 1fr;
   }
 }
+/* ---- Hero photo slider (replaces crest + institution line) ---- */
+.hero-split{grid-template-columns:minmax(360px,500px) 1fr}
+.hero-side.hero-slider{border-right:none;padding-right:0;align-items:stretch;justify-content:center;gap:14px;text-align:left;min-width:0}
+.slider-frame{position:relative;aspect-ratio:4/3;border-radius:var(--radius-card);overflow:hidden;background:#1c1b16;isolation:isolate;box-shadow:0 22px 44px -24px rgba(28,27,22,.55),0 0 0 1px var(--border-strong)}
+.slider-frame::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;z-index:6;background:linear-gradient(90deg,var(--brand-red) 0 33.4%,var(--brand-cyan) 33.4% 66.7%,var(--brand-navy) 66.7%)}
+.slide::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to top,rgba(20,19,14,.82) 0,rgba(20,19,14,.28) 34%,transparent 58%),linear-gradient(to bottom,rgba(20,19,14,.35),transparent 24%)}
+.slides{list-style:none;margin:0;padding:0;position:absolute;inset:0}
+.slide.is-leaving{visibility:visible;z-index:1}
+.slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;transition:opacity 900ms var(--ease-out),visibility 0s linear 900ms}
+.slide.is-active{opacity:1;visibility:visible;z-index:2;transition:opacity 900ms var(--ease-out),visibility 0s}
+.slide img{width:100%;height:100%;max-width:none;object-fit:cover;display:block;transform:scale(1.001);transform-origin:50% 50%;user-select:none;-webkit-user-drag:none}
+.slide:nth-child(3n+1) img{transform-origin:30% 60%}.slide:nth-child(3n+2) img{transform-origin:70% 40%}.slide:nth-child(3n) img{transform-origin:50% 70%}
+.slide-cap{position:absolute;left:18px;right:90px;bottom:20px;z-index:4;color:#fff;font-family:var(--font-display);font-size:clamp(17px,1.7vw,21px);letter-spacing:.03em;line-height:1.25;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+.slide-cap b{font-weight:700;display:inline-block;padding-left:12px;border-left:3px solid var(--brand-olive)}
+.slider-badge{position:absolute;top:16px;left:14px;z-index:6;display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 10px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--fg1);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;backdrop-filter:blur(6px);box-shadow:0 4px 14px -6px rgba(0,0,0,.4)}
+.slider-badge i{width:8px;height:8px;border-radius:50%;background:var(--brand-olive)}
+.slider-count{position:absolute;right:16px;bottom:20px;z-index:6;font-family:var(--font-display);font-size:14px;letter-spacing:.1em;color:rgba(255,255,255,.75)}
+.slider-count b{font-size:22px;color:#fff;font-weight:700}
+.s-arrow{position:absolute;top:50%;z-index:6;width:42px;height:42px;margin-top:-21px;display:grid;place-items:center;padding:0;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(28,27,22,.45);color:#fff;cursor:pointer;backdrop-filter:blur(6px);opacity:0;transition:opacity 200ms var(--ease-out),background-color 140ms var(--ease-out),transform 200ms var(--ease-out)}
+.s-prev{left:12px;transform:translateX(-8px)}.s-next{right:12px;transform:translateX(8px)}
+.hero-slider:hover .s-arrow,.hero-slider:focus-within .s-arrow{opacity:1;transform:none}
+.s-arrow:hover{background:var(--brand-olive)}
+@media (hover:none){.s-arrow{opacity:.9;transform:none;width:36px;height:36px;margin-top:-18px}}
+.slider-bar{display:flex;align-items:center;gap:14px}
+.s-dots{list-style:none;margin:0;padding:0;display:flex;gap:6px;flex:1}
+.s-dots li{flex:1}
+.s-dot{position:relative;display:block;width:100%;height:20px;padding:0;border:0;background:none;cursor:pointer}
+.s-dot::before,.s-dot::after{content:"";position:absolute;left:0;right:0;top:8px;height:4px;border-radius:2px}
+.s-dot::before{background:var(--border-strong);transition:background-color 160ms var(--ease-out)}
+.s-dot:hover::before{background:var(--brand-olive)}
+.s-dot::after{background:var(--brand-olive-hover);transform:scaleX(0);transform-origin:left}
+.s-dot.is-active::after{animation:s-fill 6s linear forwards}
+.s-dot:not(.is-active):hover::before{background:var(--brand-olive-hover)}
+.s-dot:focus-visible{outline-offset:0}
+.s-toggle{flex:none;width:32px;height:32px;display:grid;place-items:center;padding:0;border:1px solid var(--border-strong);border-radius:50%;background:var(--paper);color:var(--fg1);cursor:pointer;transition:border-color 140ms var(--ease-out),background-color 140ms var(--ease-out)}
+.s-toggle:hover{border-color:var(--brand-olive);background:var(--brand-olive-soft)}
+.s-toggle .i-play{display:none}.is-user-paused .s-toggle .i-play{display:block}.is-user-paused .s-toggle .i-pause{display:none}
+@keyframes s-fill{to{transform:scaleX(1)}}
+@keyframes s-kenburns{from{transform:scale(1.001)}to{transform:scale(1.1)}}
+.hero-slider.is-paused .s-dot.is-active::after,.hero-slider.is-paused .slide.is-active img{animation-play-state:paused}
+.is-user-paused .s-dot.is-active::after{animation:none;transform:scaleX(1)}
+@media (prefers-reduced-motion:no-preference){
+  .slide.is-active img,.slide.is-leaving img{animation:s-kenburns 7.5s ease-out forwards}
+  .slide.is-active .slide-cap{animation:rise 700ms 250ms var(--ease-out) both}
+}
+@media (prefers-reduced-motion:reduce){.slide,.slide.is-active{transition:none}.s-dot.is-active::after{animation:none;transform:scaleX(1)}}
+.hero-slider .slide-cap,.hero-slider .slider-badge{animation-delay:0s}
+@media (max-width:880px){
+  .hero-split{grid-template-columns:1fr}
+  .hero-side.hero-slider{border-bottom:none;padding-bottom:0;max-width:560px;width:100%;margin:0 auto}
+}
+@media (max-width:420px){.slide-cap{right:64px;left:14px}.slider-badge{font-size:11px}}
+@media print{.hero-slider{display:none!important}}
