@@ -142,3 +142,30 @@ p { text-align: justify; }
 }
 @media (max-width:420px){.slide-cap{right:64px;left:14px}.slider-badge{font-size:11px}}
 @media print{.hero-slider{display:none!important}}
+
+/* ---- Hero: centred title above the slider; date aligned with slider ---- */
+.hero-split{column-gap:48px;row-gap:34px}
+.hero-title{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hero-title .subtitle{margin:0 auto 10px}
+.hero-title h1{margin-bottom:0}
+
+/* ---- Sponsors & Partners ---- */
+.lead-note{max-width:680px;color:var(--fg2);margin-top:12px}
+.logo-grid{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.logo-tile{position:relative;display:grid;place-items:center;min-height:92px;padding:18px 16px;text-align:center;background:var(--paper);border:1px solid var(--border);border-radius:var(--radius-card);overflow:hidden;transition:transform 200ms var(--ease-out),box-shadow 240ms var(--ease-out),border-color 160ms var(--ease-out)}
+.logo-tile::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--brand-red) 0 33.4%,var(--brand-cyan) 33.4% 66.7%,var(--brand-navy) 66.7%);opacity:0;transition:opacity 200ms var(--ease-out)}
+.logo-tile:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift);border-color:var(--border-strong)}
+.logo-tile:hover::before{opacity:1}
+.logo-tile span{font-family:var(--font-display);font-size:17px;letter-spacing:.03em;line-height:1.3;color:var(--fg1)}
+.logo-tile img{max-width:100%;max-height:56px;width:auto;height:auto;object-fit:contain}
+.logo-group{margin:36px 0 16px;font-family:var(--font-display);font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--brand-olive-hover);display:flex;align-items:center;gap:14px}
+.logo-group::after{content:"";flex:1;height:1px;background:var(--border-strong)}
+.logo-group:first-of-type{margin-top:8px}
+.sp-cta{margin:32px 0 0;text-align:center}
+@media (max-width:520px){.logo-grid{grid-template-columns:repeat(2,1fr);gap:12px}.logo-tile{min-height:80px;padding:14px 10px}.logo-tile span{font-size:15px}}
+@media (prefers-reduced-motion:reduce){.logo-tile,.logo-tile::before{transition:none}.logo-tile:hover{transform:none}}
+.hero-split{align-items:start}
+.hero-split>.hero-side.hero-slider{align-self:start}
+.hero-split>.hero-main{align-self:start}
+.hero-main>p:first-child{margin-top:0}
+.hero-main .date-banner{margin-top:0}
