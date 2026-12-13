@@ -1,437 +1,760 @@
-/* =============================================================
-   Committees page (committees.html): leadership organisation chart (.o1-*)
-   and committee explorer (.c2-*). Loaded only on that page, after main.css.
-   ============================================================= */
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Committees — ICEAST 2027</title>
+<meta name="description" content="Organizing committee, technical programme committees, and international advisory committee of ICEAST 2027.">
+<meta name="theme-color" content="#FAF8F0">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ICEAST 2027">
+<meta property="og:title" content="Committees — ICEAST 2027">
+<meta property="og:description" content="Organizing committee, technical programme committees, and international advisory committee of ICEAST 2027.">
+<link rel="canonical" href="https://iceast.mtc.edu.om/committees.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:url" content="https://iceast.mtc.edu.om/committees.html">
+<meta property="og:image" content="https://iceast.mtc.edu.om/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ICEAST 2027 — International Conference on Engineering Advancements, Science and Technology, 31 October – 4 November 2027, Military Technological College, Muscat, Sultanate of Oman">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Committees — ICEAST 2027">
+<meta name="twitter:description" content="Organizing committee, technical programme committees, and international advisory committee of ICEAST 2027.">
+<meta name="twitter:image" content="https://iceast.mtc.edu.om/images/og-image.png">
+<meta name="twitter:image:alt" content="ICEAST 2027 — International Conference on Engineering Advancements, Science and Technology, 31 October – 4 November 2027, Military Technological College, Muscat, Sultanate of Oman">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" href="fonts/Britannic-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/BookAntiqua-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/committees.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://iceast.mtc.edu.om/"},{"@type":"ListItem","position":2,"name":"Committees","item":"https://iceast.mtc.edu.om/committees.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="accent-band"><span class="r"></span><span class="c"></span><span class="n"></span></div>
+<div class="utility-bar"><div class="wrap">
+  <ul class="ub-info" aria-label="Conference details">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><span class="ub-long" data-conf="datesLong">31 October – 4 November 2027</span><span class="ub-short" data-conf="datesShort">31 Oct – 4 Nov 2027</span></li>
+    <li class="ub-venue"><a href="venue.html#location"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Military Technological College, Muscat</span></a></li>
+  </ul>
+  <ul class="ub-contact" aria-label="Contact">
+    <li data-qc-phone hidden><a href="#" data-qc-tel aria-label="Call the conference office"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 3.5 9 3l1.6 4-2 1.3a11 11 0 0 0 5.1 5.1l1.3-2 4 1.6-.5 2.4a2 2 0 0 1-2 1.6A15 15 0 0 1 5 5.5a2 2 0 0 1 1.6-2z"/></svg><span class="ub-text" data-conf="phone"></span></a></li>
+    <li><a href="mailto:iceast@mtc.edu.om" data-qc-mail aria-label="Email iceast@mtc.edu.om"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><span class="ub-text" data-conf="email">iceast@mtc.edu.om</span></a></li>
+    <li class="ub-cta-item"><a class="ub-cta" href="call-for-papers.html">Call for Papers</a></li>
+    <li class="ub-cta-item"><a class="ub-cta ub-cta-open" href="call-for-reviewers.html">Call for Reviewers<span class="ub-open"><i aria-hidden="true"></i>Now Open</span></a></li>
+  </ul>
+</div></div>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html">
+    <img src="images/logo-mtc.png" alt="Military Technological College crest" width="52" height="52">
+    <span><span class="brand-name" data-conf="shortName">ICEAST 2027</span></span>
+  </a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="main-nav" id="nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li class="has-sub">
+        <a href="index.html#conferences">Conferences</a>
+        <ul class="sub-menu">
+        <li><a href="conferences/icsets.html" data-theme="red"><strong>ICSETS 2027</strong><small>2nd International Conference on Engineering Systems, Technology &amp; Sustainable Solutions</small></a></li>
+        <li><a href="conferences/icaset.html" data-theme="cyan"><strong>ICASET 2027</strong><small>3rd International Conference on Aeronautical Sciences, Engineering &amp; Technology</small></a></li>
+        <li><a href="conferences/icmet.html" data-theme="navy"><strong>ICMET 2027</strong><small>3rd International Conference on Marine Engineering &amp; Technology</small></a></li>
+        <li><a href="conferences/icsbc.html" data-theme="green"><strong>ICSBC 2027</strong><small>4th International Conference on Sustainable Buildings &amp; Construction</small></a></li>
+        <li><a href="conferences/icsell.html" data-theme="gold"><strong>ICSELL 2027</strong><small>2nd International Conference on Science &amp; English Language Learning</small></a></li>
+        </ul>
+      </li>
+      <li><a href="index.html#keynotes">Keynote Speakers</a></li>
+      <li><a href="call-for-papers.html">Call for Papers</a></li>
+      <li><a href="call-for-reviewers.html">Call for Reviewers</a></li>
+      <li><a href="important-dates.html">Important Dates</a></li>
+      <li><a href="committees.html" aria-current="page">Committees</a></li>
+      <li><a href="venue.html">Venue</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://iceast.mtc.edu.om/2025/">Previous Conferences</a></li>
+    </ul>
+  </nav>
+</div></header>
 
-/* ---------- Leadership organisation chart ---------- */
-/* =====================================================================
-   L1 · Organisation chart (ICEAST leadership) · prefix .o1-
-   Layout follows the width of .o1-chart (container query "o1"), so it
-   behaves the same on the page, in a preview frame or in a phone mock:
-     < 640px   vertical tree on a gold left rail (phones)
-     640-999   wing chart: Chair centred, Co-Chairs 2 + 2 on side rails
-     >= 1000   full chart: Co-Chairs flank the Chair in one row of five
-   Connectors are drawn with pseudo-elements only (no images).
-   ===================================================================== */
+<main id="main">
+  <section class="page-hero"><div class="wrap">
+    <p class="eyebrow">ICEAST 2027</p>
+    <h1>Committees</h1>
+    <p>The leadership and committees of ICEAST 2027.</p>
+  </div></section>
 
-.o1-section{
-  --o1-line:var(--brand-sand);
-  --o1-gap:14px;        /* phone: space between stacked cards   */
-  --o1-doty:47px;       /* phone: rail dot distance from card top */
-  --o1-ph:60px;         /* photo diameter                        */
-  --o1-dot:var(--paper);/* centre of a rail dot                  */
-}
-@supports (color:color-mix(in srgb,red,blue)){
-  .o1-section{--o1-line:color-mix(in srgb,var(--brand-olive) 55%,var(--paper))}
-}
+  <section class="section o1-section" id="o1-leadership" aria-labelledby="o1-title">
+    <div class="wrap">
+      <div class="section-head o1-head">
+        <p class="eyebrow"><span class="dots"><i class="r"></i><i class="c"></i><i class="n"></i></span> Patronage &amp; Leadership</p>
+        <h2 id="o1-title">ICEAST Leadership Structure</h2>
+      </div>
 
-/* ---------- Heading (site .section-head, centred) ---------- */
-.o1-head{margin:0 auto 44px;text-align:center}
-.o1-head .eyebrow{justify-content:center}
-.o1-head h2::after{left:50%;transform:translateX(-50%)}
-.o1-lead{max-width:640px;margin:0 auto;font-size:16.5px;color:var(--fg2)}
+      <div class="o1-chart">
+        <ul class="o1-tree" role="list" aria-label="ICEAST 2027 leadership structure">
+          <li class="o1-node o1-node--chief">
+            <div class="o1-card o1-card--chief">
+              <span class="o1-photo" aria-hidden="true"><img src="images/members/Saif Al Rahbi.jpg" /></span>
+              <div class="o1-text">
+                <p class="o1-role">Chief Patron</p>
+                <h3 class="o1-name"><span class="o1-rank">LIWA</span> Dr. Saif Al Rahbi</h3>
+              </div>
+            </div>
 
-/* ---------- Tree skeleton (phone first) ---------- */
-.o1-chart{container:o1 / inline-size}
-.o1-tree,.o1-branch,.o1-row{list-style:none;margin:0;padding:0}
-.o1-tree{max-width:560px;margin:0 auto;padding-left:30px}
-.o1-node{position:relative;min-width:0}
-.o1-card+.o1-branch,.o1-card+.o1-row,.o1-row>.o1-node+.o1-node{margin-top:var(--o1-gap)}
-.o1-branch--sub{margin-left:30px}
+            <ul class="o1-branch" role="list" aria-label="Under the Chief Patron">
+              <li class="o1-node o1-node--patron">
+                <div class="o1-card o1-card--patron">
+                  <span class="o1-photo" aria-hidden="true"><img src="images/members/Ahmed Al Hadidi.jpg" /></span>
+                  <div class="o1-text">
+                    <p class="o1-role">Patron</p>
+                    <h3 class="o1-name"><span class="o1-rank">AMEED</span> Dr. Ahmed Al Hadidi</h3>
+                  </div>
+                </div>
 
-/* ---------- Card ---------- */
-.o1-card{
-  position:relative;display:grid;grid-template-columns:var(--o1-ph) minmax(0,1fr);column-gap:16px;align-items:start;
-  padding:17px 16px 16px;border:1px solid var(--border);border-radius:var(--radius-card);
-  background:linear-gradient(var(--brand-sand),var(--brand-sand)) top/100% 3px no-repeat var(--paper);
-  box-shadow:0 1px 2px rgba(28,27,22,.05);
-}
-/* Patronage: thick + thin gold double rule, warm paper */
-.o1-card--chief,.o1-card--patron{
-  --o1-dot:var(--brand-olive);
-  border-color:var(--brand-sand);
-  background:linear-gradient(var(--brand-olive) 0 3px,transparent 3px 6px,var(--brand-olive) 6px 7px) top/100% 7px no-repeat,
-             linear-gradient(180deg,var(--paper-2),var(--paper) 70%);
-}
-/* ICEAST Chair uses the same card treatment as the other committee leaders. */
+                <ul class="o1-row" role="list" aria-label="ICEAST Chair and Executive Co-Chairs">
+                  <li class="o1-node o1-node--chair">
+                    <div class="o1-card o1-card--chair">
+                      <span class="o1-photo" aria-hidden="true"><img src="images/members/Majid Al Jahdhami.jpg" /></span>
+                      <div class="o1-text">
+                        <p class="o1-role">ICEAST Chair</p>
+                        <h3 class="o1-name">Dr. Majid Al Jahdhami</h3>
+                      </div>
+                    </div>
 
-/* Photo frame: a real <img> later replaces the svg inside this span */
-.o1-photo{
-  display:flex;align-items:flex-end;justify-content:center;flex:none;
-  width:var(--o1-ph);height:var(--o1-ph);border-radius:50%;overflow:hidden;
-  border:2px solid var(--brand-olive);
-  background:radial-gradient(circle at 50% 34%,var(--paper) 0,var(--brand-olive-soft) 74%);
-  box-shadow:0 0 0 3px var(--paper),0 0 0 4px var(--brand-sand);
-  color:var(--brand-sand);
-}
-.o1-photo svg{display:block;width:90%;height:90%;margin-bottom:-12%;fill:currentColor}
-.o1-photo img{display:block;width:100%;height:100%;object-fit:cover}
+                    <ul class="o1-branch o1-branch--sub" role="list" aria-label="Under the ICEAST Chair">
+                      <li class="o1-node o1-node--program">
+                        <div class="o1-card o1-card--program">
+                          <span class="o1-photo" aria-hidden="true"><img src="images/members/Yahya Al Balushi.jpg" /></span>
+                          <div class="o1-text">
+                            <p class="o1-role">ICEAST Program Chair</p>
+                            <h3 class="o1-name">Yahya Al Balushi</h3>
+                          </div>
+                        </div>
+                      </li>
+                    </ul>
+                  </li>
 
-/* Text */
-.o1-text{min-width:0}
-.o1-role{margin:0;font-size:11.5px;font-weight:700;line-height:1.35;letter-spacing:.14em;text-transform:uppercase;color:var(--fg2)}
-.o1-role::after{content:"";display:block;width:26px;height:2px;margin:7px 0 8px;border-radius:1px;background:var(--brand-olive)}
-.o1-card--chair .o1-role{color:var(--fg1)}
-.o1-nw{white-space:nowrap}
-.o1-name{margin:0;font-family:var(--font-display);font-size:17px;font-weight:700;line-height:1.22;letter-spacing:.01em;color:var(--fg1);overflow-wrap:anywhere}
-.o1-name{--o1-rank-h:18px}
-/* Rank / grade: verbatim, a small gold-edged capsule on its own line above the name */
-.o1-rank{
-  display:block;width:-moz-fit-content;width:fit-content;height:var(--o1-rank-h);margin:0 0 6px;padding:0 9px 0 10px;
-  border:1px solid var(--brand-sand);border-radius:999px;background:var(--paper);
-  font-family:var(--font-body);font-size:10.5px;font-weight:700;line-height:calc(var(--o1-rank-h) - 2px);letter-spacing:.16em;
-  color:var(--fg2);white-space:nowrap;
-}
-.o1-title{margin:6px 0 0;font-size:14.5px;font-style:italic;line-height:1.45;color:var(--fg2);overflow-wrap:anywhere}
+                  <li class="o1-node o1-node--e1">
+                    <div class="o1-card">
+                      <span class="o1-photo" aria-hidden="true">
+					  <img src="images/members/Wail Al Hikmani.jpg" /></span></span>
+                      <div class="o1-text">
+                        <p class="o1-role">Executive <span class="o1-nw">Co-Chair</span></p>
+                        <h3 class="o1-name"><span class="o1-rank">G2</span> Wail Al Hikmani</h3>
+                        <span class="o1-title">Director of Quality Assurance</span>
+                      </div>
+                    </div>
+                  </li>
 
-/* ---------- Phone connectors: left rail, dot + tick per card ---------- */
-.o1-card::before{
-  content:"";position:absolute;left:-21px;width:2px;
-  top:var(--o1-doty);bottom:calc(-1 * (var(--o1-gap) + var(--o1-doty)) - 1px); /* 1px overlap hides sub-pixel seams */
-  background:var(--o1-line);
-}
-.o1-card::after{
-  content:"";position:absolute;left:-26px;top:calc(var(--o1-doty) - 6px);width:26px;height:12px;
-  background:radial-gradient(circle at 6px 50%,var(--o1-dot) 0 2.6px,var(--brand-olive) 3.2px 4.6px,transparent 5.2px),
-             linear-gradient(var(--o1-line),var(--o1-line)) right center/14px 2px no-repeat;
-}
-.o1-row>.o1-node:last-child>.o1-card::before{content:none}
-/* Program Chair: indented, the main rail runs past it, an elbow drops from the Chair */
-.o1-node--program>.o1-card::before{left:-51px}
-.o1-node--program>.o1-card::after{
-  left:-16px;top:calc(-1 * var(--o1-gap) - 1px);width:16px;height:calc(var(--o1-gap) + var(--o1-doty) + 2px);
-  background:none;border:solid var(--o1-line);border-width:0 0 2px 2px;border-bottom-left-radius:10px;
-}
+                  <li class="o1-node o1-node--e2">
+                    <div class="o1-card">
+                      <span class="o1-photo" aria-hidden="true"><img src="images/members/Badar Al Ghunaimi.jpg" /></span>
+                      <div class="o1-text">
+                        <p class="o1-role">Executive <span class="o1-nw">Co-Chair</span></p>
+                        <h3 class="o1-name">Eng. Badar Al Ghunaimi</h3>
+                        <span class="o1-title">Vice Dean for Academic Affairs</span>
+                      </div>
+                    </div>
+                  </li>
 
-@container o1 (max-width:360px){
-  .o1-tree{--o1-ph:52px;--o1-doty:43px}
-  .o1-card{column-gap:12px;padding-left:12px;padding-right:12px}
-}
+                  <li class="o1-node o1-node--e3">
+                    <div class="o1-card">
+                      <span class="o1-photo" aria-hidden="true"><img src="images/members/Hassan Al Saidi.jpg" /></span>
+                      <div class="o1-text">
+                        <p class="o1-role">Executive <span class="o1-nw">Co-Chair</span></p>
+                        <h3 class="o1-name"><span class="o1-rank">AQEED</span> Hassan Al Saidi</h3>
+                        <span class="o1-title">Vice Dean of Finance and Support Services</span>
+                      </div>
+                    </div>
+                  </li>
 
-/* =====================================================================
-   Chart mode (chart width >= 640px)
-   ===================================================================== */
-@container o1 (min-width:640px){
-  .o1-tree{max-width:none;padding-left:0}
-  .o1-tree,.o1-branch{display:flex;flex-direction:column;align-items:center}
-  .o1-node{display:flex;flex-direction:column;align-items:center;width:100%}
-  .o1-card+.o1-branch,.o1-card+.o1-row,.o1-row>.o1-node+.o1-node{margin-top:0}
-  .o1-branch--sub{margin-left:0}
+                  <li class="o1-node o1-node--e4">
+                    <div class="o1-card">
+                      <span class="o1-photo" aria-hidden="true"><img src="images/members/Ahmed Al Siyabi.jpg" /> </span>
+                      <div class="o1-text">
+                        <p class="o1-role">Executive <span class="o1-nw">Co-Chair</span></p>
+                        <h3 class="o1-name"><span class="o1-rank">AQEED</span> Ahmed Al Siyabi</h3>
+                        <span class="o1-title">Director of Applied Research</span>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-  .o1-card{--o1-ph:84px;display:flex;flex-direction:column;align-items:center;width:100%;padding:26px 16px 22px;text-align:center}
-  .o1-card::before,.o1-card::after{content:none}
-  .o1-card--chief{--o1-ph:116px;max-width:288px;padding-top:30px}
-  .o1-card--patron{--o1-ph:104px;max-width:264px;padding-top:30px}
-  .o1-card--chair{--o1-ph:84px}
-  .o1-photo{margin-bottom:18px}
-  .o1-role{font-size:11px;letter-spacing:.13em}
-  .o1-role::after{margin:8px auto 10px}
-  .o1-name,.o1-title{text-wrap:balance}
-  .o1-rank{margin:0 auto 7px}
-  .o1-row>.o1-node:not(.o1-node--chair)>.o1-card .o1-name:not(:has(.o1-rank))::before{content:"";display:block;height:calc(var(--o1-rank-h) + 7px)}
-  .o1-name{font-size:18px}
-  .o1-card--chief .o1-name,.o1-card--patron .o1-name{font-size:21px}
-  .o1-card--chair .o1-name{font-size:18px}
+  <section class="section alt c2-section" aria-labelledby="c2-heading">
+    <div class="wrap">
+      <div class="section-head c2-head">
+        <p class="eyebrow"><span class="dots"><i class="r"></i><i class="c"></i><i class="n"></i></span> Committees</p>
+        <h2 id="c2-heading">ICEAST Committees Structure</h2>
+        <p class="c2-meta">10 committees <span aria-hidden="true">&middot;</span> 2 principal <span aria-hidden="true">&middot;</span> 8 sub-committees</p>
+      </div>
 
-  /* vertical stems between levels */
-  .o1-branch{--o1-stem:36px;position:relative;width:100%;padding-top:var(--o1-stem)}
-  .o1-branch::before{content:"";position:absolute;left:50%;top:0;width:2px;height:var(--o1-stem);margin-left:-1px;background:var(--o1-line)}
+      <div class="c2-explorer" data-c2 data-c2-label="ICEAST committees">
+        <div class="c2-tools"><button type="button" class="c2-expand" data-c2-expand hidden>Expand all</button></div>
+        <p class="c2-group"><span>Principal committees</span></p>
 
-  /* level 3: trunk from the Patron, a horizontal bus, a stem into each card */
-  .o1-row{
-    --o1-t1:30px;--o1-t2:26px;--o1-rg:18px;--o1-bus:6px;
-    position:relative;display:grid;width:100%;padding-top:calc(var(--o1-t1) + var(--o1-t2));
-    grid-template-columns:minmax(0,1fr) minmax(0,1.12fr) minmax(0,1fr);column-gap:20px;row-gap:var(--o1-rg);
-  }
-  .o1-row::before{content:"";position:absolute;left:50%;top:0;width:2px;height:var(--o1-t1);margin-left:-1px;background:var(--o1-line)}
-  .o1-row::after{content:"";position:absolute;top:calc(var(--o1-t1) - 1px);left:var(--o1-bus);right:var(--o1-bus);height:2px;background:var(--o1-line)}
-  .o1-row>.o1-node{align-items:stretch}
-  .o1-row>.o1-node>.o1-card{flex:1 1 auto}
-  .o1-row>.o1-node::before{content:"";position:absolute;left:50%;top:calc(-1 * var(--o1-t2));width:2px;height:var(--o1-t2);margin-left:-1px;background:var(--o1-line)}
+        <details class="c2-item" id="committee-steering" data-c2-count="13 members" open>
+          <summary class="c2-summary">
+            <span class="c2-medal" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2"/><path d="M12 2v8M12 14v8M2 12h8M14 12h8M4.9 4.9l5.7 5.7M13.4 13.4l5.7 5.7M19.1 4.9l-5.7 5.7M10.6 13.4l-5.7 5.7"/></svg></span>
+            <span class="c2-sum-text">
+              <span class="c2-sum-name">Steering Committee</span>
+              <span class="c2-sum-meta"><span class="c2-sum-role">Chair</span> <span class="c2-sum-person"><span class="c2-rank">AMEED</span> Dr. Ahmed Al Hadidi</span></span>
+            </span>
+            <span class="c2-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="c2-body" id="committee-steering-panel">
+            <div class="c2-panel-head">
+              <span class="c2-medal c2-medal-lg" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2"/><path d="M12 2v8M12 14v8M2 12h8M14 12h8M4.9 4.9l5.7 5.7M13.4 13.4l5.7 5.7M19.1 4.9l-5.7 5.7M10.6 13.4l-5.7 5.7"/></svg></span>
+              <div class="c2-panel-titles">
+                <p class="c2-kicker">Principal committee <span aria-hidden="true">&middot;</span> 01 of 10</p>
+                <h3 class="c2-title">Steering Committee</h3>
+              </div>
+            </div>
+            <div class="c2-leads c2-leads-2">
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Chair</p>
+                  <p class="c2-name"><span class="c2-rank">AMEED</span> Dr. Ahmed Al Hadidi</p>
+                  <p class="c2-member-unit">ICEAST Patron</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2"/><path d="M12 2v8M12 14v8M2 12h8M14 12h8M4.9 4.9l5.7 5.7M13.4 13.4l5.7 5.7M19.1 4.9l-5.7 5.7M10.6 13.4l-5.7 5.7"/></svg>
+              </div>
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Co-Chair</p>
+                  <p class="c2-name">Dr. Majid Al Jahdhami</p>
+                  <p class="c2-member-unit">ICEAST General Chair</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2"/><path d="M12 2v8M12 14v8M2 12h8M14 12h8M4.9 4.9l5.7 5.7M13.4 13.4l5.7 5.7M19.1 4.9l-5.7 5.7M10.6 13.4l-5.7 5.7"/></svg>
+              </div>
+            </div>
+            <div class="c2-members">
+              <h4 class="c2-members-title">Members</h4>
+              <ul class="c2-grid">
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Eng. Badar Al Ghunaimi</span><span class="c2-member-unit">Executive Co-Chair (Vice Dean for Academic Affairs)</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">AQEED</span> Hassan Al Saidi</span><span class="c2-member-unit">Executive Co-Chair (Vice Dean of Finance and Support Services)</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">AQEED</span> Ahmed Al Siyabi</span><span class="c2-member-unit">Executive Co-Chair (Director of Applied Research)</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G2</span> Wail Mohamed Al Hikmani</span><span class="c2-member-unit">Executive Co-Chair (Director of Quality Assurance)</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Yahya Al Balushi</span><span class="c2-member-unit">ICEAST Program Chair</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Head of Systems Engineering Department</span><span class="c2-member-unit">ICSETS Chair</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Head of Aeronautical Engineering Department</span><span class="c2-member-unit">ICASET Chair</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Head of Marine Engineering Department</span><span class="c2-member-unit">ICMET Chair</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Head of Foundation Program Department</span><span class="c2-member-unit">ICSELL Chair</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Head of Civil Engineering Department</span><span class="c2-member-unit">ICSBC Chair</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Prof. Abdullah Al Badi</span><span class="c2-member-unit">IEEE Oman Section Chair</span></li>
+              </ul>
+            </div>
+          </div>
+        </details>
 
-  /* ICEAST Chair: centre column, spans the card row and the Program Chair row */
-  .o1-node--chair{grid-column:2;grid-row:1 / span 2;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid}
-  .o1-node--chair::after{
-    content:"";position:absolute;left:50%;top:calc(-1 * var(--o1-t2) - 6px);width:12px;height:12px;margin-left:-6px;
-    border-radius:50%;background:var(--brand-olive);box-shadow:0 0 0 3px var(--paper);
-  }
-  .o1-node--chair>.o1-branch{--o1-stem:18px}
-  .o1-node--chair>.o1-branch::before{top:calc(-1 * var(--o1-rg));height:calc(var(--o1-stem) + var(--o1-rg))}
-  .o1-node--program{flex:1 1 auto;align-items:stretch}
-  .o1-node--program>.o1-card{flex:1 1 auto}
+        <details class="c2-item" id="committee-organizing" data-c2-count="9 members">
+          <summary class="c2-summary">
+            <span class="c2-medal" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="9" y="3" width="6" height="4.5" rx="1"/><rect x="3" y="16.5" width="6" height="4.5" rx="1"/><rect x="15" y="16.5" width="6" height="4.5" rx="1"/><path d="M12 7.5v4.5M6 16.5V12h12v4.5"/></svg></span>
+            <span class="c2-sum-text">
+              <span class="c2-sum-name">Organizing Committee</span>
+              <span class="c2-sum-meta"><span class="c2-sum-role">Chair</span> <span class="c2-sum-person">Dr. Majid Al Jahdhami</span></span>
+            </span>
+            <span class="c2-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="c2-body" id="committee-organizing-panel">
+            <div class="c2-panel-head">
+              <span class="c2-medal c2-medal-lg" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="9" y="3" width="6" height="4.5" rx="1"/><rect x="3" y="16.5" width="6" height="4.5" rx="1"/><rect x="15" y="16.5" width="6" height="4.5" rx="1"/><path d="M12 7.5v4.5M6 16.5V12h12v4.5"/></svg></span>
+              <div class="c2-panel-titles">
+                <p class="c2-kicker">Principal committee <span aria-hidden="true">&middot;</span> 02 of 10</p>
+                <h3 class="c2-title">Organizing Committee</h3>
+              </div>
+            </div>
+            <div class="c2-leads c2-leads-2">
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Chair</p>
+                  <p class="c2-name">Dr. Majid Al Jahdhami</p>
+                  <p class="c2-member-unit">ICEAST General Chair</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="4.5" rx="1"/><rect x="3" y="16.5" width="6" height="4.5" rx="1"/><rect x="15" y="16.5" width="6" height="4.5" rx="1"/><path d="M12 7.5v4.5M6 16.5V12h12v4.5"/></svg>
+              </div>
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Co-Chair</p>
+                  <p class="c2-name">Yahya Al Balushi</p>
+                  <p class="c2-member-unit">ICEAST Program Management <br> &amp; Awards Committee Chair</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="4.5" rx="1"/><rect x="3" y="16.5" width="6" height="4.5" rx="1"/><rect x="15" y="16.5" width="6" height="4.5" rx="1"/><path d="M12 7.5v4.5M6 16.5V12h12v4.5"/></svg>
+              </div>
+            </div>
+            <div class="c2-members">
+              <h4 class="c2-members-title">Members</h4>
+              <ul class="c2-grid">
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">MQM</span> Salim Al Shibli</span><span class="c2-member-unit">ICEAST Publication &amp; Technical Program Committee Chair</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">MQM</span> Sabri Al Hashami</span><span class="c2-member-unit">Financial Committee Chair</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">MQM</span> Nasser Al Aliyani</span><span class="c2-member-unit">Sponsorship &amp; Partnerships Committee</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G3</span> Jamal Al Husseini</span><span class="c2-member-unit">Logistics &amp; Operations Committee Chair</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G3</span> Aimen Al Mawali</span><span class="c2-member-unit">International Relations Committee</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">RAID</span> Issa Al Zadjali</span><span class="c2-member-unit">Publicity, Digital Platform Committee Chair</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">RAID</span> Khalaf Al Maawali</span><span class="c2-member-unit">Registration Committee Chair</span></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+        <p class="c2-group"><span>Sub-committees</span></p>
 
-  /* wings: Co-Chairs 1-2 on a left rail, 3-4 on a right rail */
-  .o1-node--e1{grid-column:1;grid-row:1}
-  .o1-node--e2{grid-column:1;grid-row:2}
-  .o1-node--e3{grid-column:3;grid-row:1}
-  .o1-node--e4{grid-column:3;grid-row:2}
-  .o1-node--e1,.o1-node--e2{padding-left:28px}
-  .o1-node--e3,.o1-node--e4{padding-right:28px}
-  .o1-row>.o1-node--e1::before,.o1-row>.o1-node--e2::before{left:6px;margin-left:0}
-  .o1-row>.o1-node--e3::before,.o1-row>.o1-node--e4::before{left:auto;right:6px;margin-left:0}
-  .o1-row>.o1-node--e1::before,.o1-row>.o1-node--e3::before{height:auto;bottom:calc(-1 * var(--o1-rg) - 1px)}
-  .o1-row>.o1-node--e2::before,.o1-row>.o1-node--e4::before{top:0;height:50%}
-  .o1-row>.o1-node--e1::after,.o1-row>.o1-node--e2::after,.o1-row>.o1-node--e3::after,.o1-row>.o1-node--e4::after{content:"";position:absolute;top:calc(50% - 6px);width:27px;height:12px}
-  .o1-row>.o1-node--e1::after,.o1-row>.o1-node--e2::after{
-    left:1px;
-    background:radial-gradient(circle at 6px 50%,var(--paper) 0 2.6px,var(--brand-olive) 3.2px 4.6px,transparent 5.2px),
-               linear-gradient(var(--o1-line),var(--o1-line)) right center/16px 2px no-repeat;
-  }
-  .o1-row>.o1-node--e3::after,.o1-row>.o1-node--e4::after{
-    right:1px;
-    background:radial-gradient(circle at calc(100% - 6px) 50%,var(--paper) 0 2.6px,var(--brand-olive) 3.2px 4.6px,transparent 5.2px),
-               linear-gradient(var(--o1-line),var(--o1-line)) left center/16px 2px no-repeat;
-  }
-}
+        <details class="c2-item" id="committee-publication" data-c2-count="9 members">
+          <summary class="c2-summary">
+            <span class="c2-medal" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 6.8C10.2 5.4 7.4 4.8 3.5 5.2v13c3.9-.4 6.7.2 8.5 1.6 1.8-1.4 4.6-2 8.5-1.6v-13c-3.9-.4-6.7.2-8.5 1.6z"/><path d="M12 6.8v13"/></svg></span>
+            <span class="c2-sum-text">
+              <span class="c2-sum-name">Publication &amp; Technical Program Committee</span>
+              <span class="c2-sum-meta"><span class="c2-sum-role">Chair</span> <span class="c2-sum-person"><span class="c2-rank">MQM</span> Salim Saif Salim Al Shibli</span></span>
+            </span>
+            <span class="c2-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="c2-body" id="committee-publication-panel">
+            <div class="c2-panel-head">
+              <span class="c2-medal c2-medal-lg" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 6.8C10.2 5.4 7.4 4.8 3.5 5.2v13c3.9-.4 6.7.2 8.5 1.6 1.8-1.4 4.6-2 8.5-1.6v-13c-3.9-.4-6.7.2-8.5 1.6z"/><path d="M12 6.8v13"/></svg></span>
+              <div class="c2-panel-titles">
+                <p class="c2-kicker">Sub-committee <span aria-hidden="true">&middot;</span> 03 of 10</p>
+                <h3 class="c2-title">Publication &amp; Technical Program Committee</h3>
+              </div>
+            </div>
+            <div class="c2-leads c2-leads-2">
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Chair</p>
+                  <p class="c2-name"><span class="c2-rank">MQM</span> Salim Saif Salim Al Shibli</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.8C10.2 5.4 7.4 4.8 3.5 5.2v13c3.9-.4 6.7.2 8.5 1.6 1.8-1.4 4.6-2 8.5-1.6v-13c-3.9-.4-6.7.2-8.5 1.6z"/><path d="M12 6.8v13"/></svg>
+              </div>
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Co-Chair</p>
+                  <p class="c2-name"><span class="c2-rank">G3</span> Dr. Fahad Al Saadi</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.8C10.2 5.4 7.4 4.8 3.5 5.2v13c3.9-.4 6.7.2 8.5 1.6 1.8-1.4 4.6-2 8.5-1.6v-13c-3.9-.4-6.7.2-8.5 1.6z"/><path d="M12 6.8v13"/></svg>
+              </div>
+            </div>
+            <div class="c2-members">
+              <h4 class="c2-members-title">Members</h4>
+              <ul class="c2-grid">
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Dr. Mohamed Misbah Elkhatib</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Dr. Abdullah Ahmed Umar</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Dr. Haq Nawaz</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Dr. Mohammad Sayeed Hossain</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Dr. T. Raja Rani</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Mr. Amol Deshmukh</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">IEEE Technical Officer (Prfo. Lazhar)</span></li>
+              </ul>
+            </div>
+          </div>
+        </details>
 
-/* =====================================================================
-   Full chart (chart width >= 1000px): one row of five, Chair in the centre
-   ===================================================================== */
-@container o1 (min-width:1000px){
-  .o1-row{
-    --o1-rg:0px;--o1-cg:16px;
-    --o1-bus:calc((100% - 4 * var(--o1-cg)) / 10.4); /* centre of the first / last column */
-    grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,1.2fr) repeat(2,minmax(0,1fr));
-    column-gap:var(--o1-cg);
-  }
-  .o1-node--e1{grid-column:1;grid-row:1}
-  .o1-node--e2{grid-column:2;grid-row:1}
-  .o1-node--chair{grid-column:3}
-  .o1-node--e3{grid-column:4;grid-row:1}
-  .o1-node--e4{grid-column:5;grid-row:1}
-  .o1-node--e1,.o1-node--e2,.o1-node--e3,.o1-node--e4{padding:0}
-  .o1-row>.o1-node--e1::before,.o1-row>.o1-node--e2::before,.o1-row>.o1-node--e3::before,.o1-row>.o1-node--e4::before{
-    left:50%;right:auto;top:calc(-1 * var(--o1-t2));bottom:auto;height:var(--o1-t2);margin-left:-1px;
-  }
-  .o1-row>.o1-node--e1::after,.o1-row>.o1-node--e2::after,.o1-row>.o1-node--e3::after,.o1-row>.o1-node--e4::after{content:none}
-  .o1-node--chair>.o1-branch{--o1-stem:30px}
-}
-@container o1 (min-width:1120px){
-  .o1-row{--o1-cg:20px}
-  .o1-card{padding-left:18px;padding-right:18px}
-}
+        <details class="c2-item" id="committee-logistics" data-c2-count="11 members">
+          <summary class="c2-summary">
+            <span class="c2-medal" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13.5 16.5v-10h-11v10h2.6M8.9 16.5h6.2M18.9 16.5h1.6v-3.7l-2.8-3.3h-4.2"/><circle cx="7" cy="16.8" r="1.9"/><circle cx="17" cy="16.8" r="1.9"/></svg></span>
+            <span class="c2-sum-text">
+              <span class="c2-sum-name">Logistics &amp; Operations Committee</span>
+              <span class="c2-sum-meta"><span class="c2-sum-role">Chair</span> <span class="c2-sum-person"><span class="c2-rank">G3</span> Jamal Nasser Salem Al Husseini</span></span>
+            </span>
+            <span class="c2-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="c2-body" id="committee-logistics-panel">
+            <div class="c2-panel-head">
+              <span class="c2-medal c2-medal-lg" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13.5 16.5v-10h-11v10h2.6M8.9 16.5h6.2M18.9 16.5h1.6v-3.7l-2.8-3.3h-4.2"/><circle cx="7" cy="16.8" r="1.9"/><circle cx="17" cy="16.8" r="1.9"/></svg></span>
+              <div class="c2-panel-titles">
+                <p class="c2-kicker">Sub-committee <span aria-hidden="true">&middot;</span> 04 of 10</p>
+                <h3 class="c2-title">Logistics &amp; Operations Committee</h3>
+              </div>
+            </div>
+            <div class="c2-leads c2-leads-2">
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Chair</p>
+                  <p class="c2-name"><span class="c2-rank">G3</span> Jamal Nasser Salem Al Husseini</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 16.5v-10h-11v10h2.6M8.9 16.5h6.2M18.9 16.5h1.6v-3.7l-2.8-3.3h-4.2"/><circle cx="7" cy="16.8" r="1.9"/><circle cx="17" cy="16.8" r="1.9"/></svg>
+              </div>
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Co-Chair</p>
+                  <p class="c2-name"><span class="c2-rank">G4</span> Yahya Hamed Mohammed Al Wahaibi</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 16.5v-10h-11v10h2.6M8.9 16.5h6.2M18.9 16.5h1.6v-3.7l-2.8-3.3h-4.2"/><circle cx="7" cy="16.8" r="1.9"/><circle cx="17" cy="16.8" r="1.9"/></svg>
+              </div>
+            </div>
+            <div class="c2-members">
+              <h4 class="c2-members-title">Members</h4>
+              <ul class="c2-grid">
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">RAID</span> Dr. Khalid Salim Khalid Al Balushi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">RAID</span> Nasser Saif Suliman Al Yahyai</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">NQB</span> Nasser Mohammed Salim Al Mashaykhi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">MUL1</span> Zakariya Sulaiman Al Saba Al Zakwani</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G6</span> Abdulmalik Yaqoob Rashid Al Mamari</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G6</span> Abdullah Masoud Rashid Al Hinai</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G6</span> Muayad Badar Abdullah Al Maharmi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G6</span> Amal Habib Ali Al Jardani</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Mohammed Ali Khalfan Al Habsi</span></li>
+              </ul>
+            </div>
+          </div>
+        </details>
 
-/* ---------- Interaction and preference hooks ---------- */
-@media (hover:hover){
-  .o1-card:hover{border-color:var(--border-strong);box-shadow:var(--shadow-lift)}
-  .o1-card--chair:hover{border-color:var(--brand-olive-hover)}
-}
-@media (prefers-reduced-motion:no-preference){
-  .o1-card{transition:border-color 160ms var(--ease-out),box-shadow 240ms var(--ease-out)}
-}
-@media (forced-colors:active){
-  .o1-section :is(.o1-card,.o1-node,.o1-row,.o1-branch)::before,
-  .o1-section :is(.o1-card,.o1-node,.o1-row)::after{forced-color-adjust:none;background:CanvasText}
-  .o1-section .o1-card::after{top:calc(var(--o1-doty) - 1px);height:2px}
-  .o1-section :is(.o1-node--e1,.o1-node--e2,.o1-node--e3,.o1-node--e4)::after{top:calc(50% - 1px);height:2px}
-  .o1-section .o1-node--program>.o1-card::after{top:calc(-1 * var(--o1-gap) - 1px);height:calc(var(--o1-gap) + var(--o1-doty) + 2px);background:none;border-color:CanvasText}
-}
+        <details class="c2-item" id="committee-financial" data-c2-count="2 members">
+          <summary class="c2-summary">
+            <span class="c2-medal" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/><circle cx="12" cy="12" r="2.8"/><path d="M6 9.5v5M18 9.5v5"/></svg></span>
+            <span class="c2-sum-text">
+              <span class="c2-sum-name">Financial Committee</span>
+              <span class="c2-sum-meta"><span class="c2-sum-role">Chair</span> <span class="c2-sum-person"><span class="c2-rank">MQM</span> Sabri Nasser Khalfan Al Hashami</span></span>
+            </span>
+            <span class="c2-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="c2-body" id="committee-financial-panel">
+            <div class="c2-panel-head">
+              <span class="c2-medal c2-medal-lg" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/><circle cx="12" cy="12" r="2.8"/><path d="M6 9.5v5M18 9.5v5"/></svg></span>
+              <div class="c2-panel-titles">
+                <p class="c2-kicker">Sub-committee <span aria-hidden="true">&middot;</span> 05 of 10</p>
+                <h3 class="c2-title">Financial Committee</h3>
+              </div>
+            </div>
+            <div class="c2-leads c2-leads-2">
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Chair</p>
+                  <p class="c2-name"><span class="c2-rank">MQM</span> Sabri Nasser Khalfan Al Hashami</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/><circle cx="12" cy="12" r="2.8"/><path d="M6 9.5v5M18 9.5v5"/></svg>
+              </div>
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Co-Chair</p>
+                  <p class="c2-name"><span class="c2-rank">RAID</span> Nasser Mohammed Nasser Al Riyami</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/><circle cx="12" cy="12" r="2.8"/><path d="M6 9.5v5M18 9.5v5"/></svg>
+              </div>
+            </div>
+          </div>
+        </details>
 
-/* ---------- Committee explorer ---------- */
-/* C2 - Committee explorer.
-   Base = accordion (phones, tablets, and every width without JavaScript).
-   From 881px C2.js adds .c2-is-tabs to [data-c2]: committee list on the left, selected committee on the right.
-   All selectors are scoped to the c2- prefix; colours and fonts come from the site tokens in css/main.css.
-   Small gold captions use --brand-olive-press, the darkest gold token (about 4.4:1 on white). */
+        <details class="c2-item" id="committee-registration" data-c2-count="7 members">
+          <summary class="c2-summary">
+            <span class="c2-medal" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9 4.5H6.5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-14a1 1 0 0 0-1-1H15"/><rect x="9" y="3" width="6" height="3" rx="1"/><path d="m8.8 13.2 2.2 2.2 4.4-4.6"/></svg></span>
+            <span class="c2-sum-text">
+              <span class="c2-sum-name">Registration Committee</span>
+              <span class="c2-sum-meta"><span class="c2-sum-role">Chair</span> <span class="c2-sum-person"><span class="c2-rank">RAID</span> Khalaf Abdullah Khalaf Al Maawali</span></span>
+            </span>
+            <span class="c2-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="c2-body" id="committee-registration-panel">
+            <div class="c2-panel-head">
+              <span class="c2-medal c2-medal-lg" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9 4.5H6.5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-14a1 1 0 0 0-1-1H15"/><rect x="9" y="3" width="6" height="3" rx="1"/><path d="m8.8 13.2 2.2 2.2 4.4-4.6"/></svg></span>
+              <div class="c2-panel-titles">
+                <p class="c2-kicker">Sub-committee <span aria-hidden="true">&middot;</span> 06 of 10</p>
+                <h3 class="c2-title">Registration Committee</h3>
+              </div>
+            </div>
+            <div class="c2-leads c2-leads-2">
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Chair</p>
+                  <p class="c2-name"><span class="c2-rank">RAID</span> Khalaf Abdullah Khalaf Al Maawali</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4.5H6.5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-14a1 1 0 0 0-1-1H15"/><rect x="9" y="3" width="6" height="3" rx="1"/><path d="m8.8 13.2 2.2 2.2 4.4-4.6"/></svg>
+              </div>
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Co-Chair</p>
+                  <p class="c2-name"><span class="c2-rank">G5</span> Najah Salim Mohammed Al Siyabi</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4.5H6.5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-14a1 1 0 0 0-1-1H15"/><rect x="9" y="3" width="6" height="3" rx="1"/><path d="m8.8 13.2 2.2 2.2 4.4-4.6"/></svg>
+              </div>
+            </div>
+            <div class="c2-members">
+              <h4 class="c2-members-title">Members</h4>
+              <ul class="c2-grid">
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">MUL</span> Mohammed Ahmed Salim Al Mahdali</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G6</span> Tarfa Abdullah Sultan Al Busaidi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G7</span> Mohammed Abdallah Ali Al Jahwari</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Humaid Ali Humaid Al Zahili</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Luisito Borlongan Layon</span></li>
+              </ul>
+            </div>
+          </div>
+        </details>
 
-/* ---------- Section head ---------- */
-.c2-head{max-width:800px}
-.c2-intro{margin:0 0 8px;color:var(--fg2);max-width:720px}
-.c2-meta{margin:0;font-size:14px;letter-spacing:.05em;color:var(--fg3)}
+        <details class="c2-item" id="committee-program-awards" data-c2-count="8 members">
+          <summary class="c2-summary">
+            <span class="c2-medal" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="9" r="5.5"/><circle cx="12" cy="9" r="2.2"/><path d="M8.6 13.3 7.2 21l4.8-2.6 4.8 2.6-1.4-7.7"/></svg></span>
+            <span class="c2-sum-text">
+              <span class="c2-sum-name">Program Management &amp; Awards Committee</span>
+              <span class="c2-sum-meta"><span class="c2-sum-role">Chair</span> <span class="c2-sum-person">Yahya Al Balushi</span></span>
+            </span>
+            <span class="c2-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="c2-body" id="committee-program-awards-panel">
+            <div class="c2-panel-head">
+              <span class="c2-medal c2-medal-lg" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="9" r="5.5"/><circle cx="12" cy="9" r="2.2"/><path d="M8.6 13.3 7.2 21l4.8-2.6 4.8 2.6-1.4-7.7"/></svg></span>
+              <div class="c2-panel-titles">
+                <p class="c2-kicker">Sub-committee <span aria-hidden="true">&middot;</span> 07 of 10</p>
+                <h3 class="c2-title">Program Management &amp; Awards Committee</h3>
+              </div>
+            </div>
+            <div class="c2-leads c2-leads-3">
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Chair</p>
+                  <p class="c2-name">Yahya Al Balushi</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="5.5"/><circle cx="12" cy="9" r="2.2"/><path d="M8.6 13.3 7.2 21l4.8-2.6 4.8 2.6-1.4-7.7"/></svg>
+              </div>
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Co-Chair</p>
+                  <p class="c2-name"><span class="c2-rank">RAID</span> Abdulaziz Mohamed Al Muqaimi</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="5.5"/><circle cx="12" cy="9" r="2.2"/><path d="M8.6 13.3 7.2 21l4.8-2.6 4.8 2.6-1.4-7.7"/></svg>
+              </div>
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Co-Chair</p>
+                  <p class="c2-name"><span class="c2-rank">RAID</span> Ismaeel Said Abdullah Al Busaidi</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="5.5"/><circle cx="12" cy="9" r="2.2"/><path d="M8.6 13.3 7.2 21l4.8-2.6 4.8 2.6-1.4-7.7"/></svg>
+              </div>
+            </div>
+            <div class="c2-members">
+              <h4 class="c2-members-title">Members</h4>
+              <ul class="c2-grid">
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Venugopalan Patinharapat</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Dr. Inam Bari Ghulam</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">MUL1</span> Ahmed Said Abdullah Al Hinai</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">Dr. Muhammad Raisuddin Ahmed</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name">John Stephen Mckee</span></li>
+              </ul>
+            </div>
+          </div>
+        </details>
 
-/* ---------- Explorer shell ---------- */
-.c2-explorer{position:relative;min-width:0;scroll-margin-top:96px}
-.c2-tools{display:flex;justify-content:flex-end}
-.c2-expand{margin:0 0 4px;padding:6px 14px;font:inherit;font-size:13.5px;color:var(--fg2);background:var(--paper);border:1px solid var(--border-strong);border-radius:var(--radius-btn);cursor:pointer;transition:border-color 140ms var(--ease-out),color 140ms var(--ease-out)}
-.c2-expand[hidden]{display:none}
-.c2-expand:hover{border-color:var(--brand-olive);color:var(--brand-olive-press)}
-.c2-expand:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
+        <details class="c2-item" id="committee-sponsorship" data-c2-count="6 members">
+          <summary class="c2-summary">
+            <span class="c2-medal" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></svg></span>
+            <span class="c2-sum-text">
+              <span class="c2-sum-name">Sponsorship &amp; Partnerships Committee</span>
+              <span class="c2-sum-meta"><span class="c2-sum-role">Chair</span> <span class="c2-sum-person"><span class="c2-rank">MQM</span> Nasser Rashid Salim Al Aliyani</span></span>
+            </span>
+            <span class="c2-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="c2-body" id="committee-sponsorship-panel">
+            <div class="c2-panel-head">
+              <span class="c2-medal c2-medal-lg" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></svg></span>
+              <div class="c2-panel-titles">
+                <p class="c2-kicker">Sub-committee <span aria-hidden="true">&middot;</span> 08 of 10</p>
+                <h3 class="c2-title">Sponsorship &amp; Partnerships Committee</h3>
+              </div>
+            </div>
+            <div class="c2-leads c2-leads-3">
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Chair</p>
+                  <p class="c2-name"><span class="c2-rank">MQM</span> Nasser Rashid Salim Al Aliyani</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></svg>
+              </div>
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Co-Chair</p>
+                  <p class="c2-name"><span class="c2-rank">MQM</span> Husain Mohamed Qambar Al Ajmi</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></svg>
+              </div>
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Co-Chair</p>
+                  <p class="c2-name"><span class="c2-rank">G4</span> Abdullah Humaid Hamed Al Kalbani</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></svg>
+              </div>
+            </div>
+            <div class="c2-members">
+              <h4 class="c2-members-title">Members</h4>
+              <ul class="c2-grid">
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">NQB</span> Ahmed Mohammed Hamood Al Dhahli</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G7</span> Saba Ahmed Khalfan Al Hadidi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">RAID</span> Nasser Mohammed Nasser Al Riyami</span></li>
+              </ul>
+            </div>
+          </div>
+        </details>
 
-/* Group labels ("Principal committees", "Sub-committees") */
-.c2-group{display:flex;align-items:center;gap:14px;margin:30px 0 12px;font-size:12.5px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:var(--brand-olive-press)}
-.c2-group span{min-width:0}
-.c2-group::after{content:"";flex:1 1 24px;height:1px;background:linear-gradient(90deg,var(--border-strong),transparent)}
-.c2-tools+.c2-group{margin-top:6px}
+        <details class="c2-item" id="committee-international" data-c2-count="8 members">
+          <summary class="c2-summary">
+            <span class="c2-medal" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3z"/></svg></span>
+            <span class="c2-sum-text">
+              <span class="c2-sum-name">International Relations Committee</span>
+              <span class="c2-sum-meta"><span class="c2-sum-role">Chair</span> <span class="c2-sum-person"><span class="c2-rank">G3</span> Aimen Sulaiman Ahmed Al Mawali</span></span>
+            </span>
+            <span class="c2-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="c2-body" id="committee-international-panel">
+            <div class="c2-panel-head">
+              <span class="c2-medal c2-medal-lg" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3z"/></svg></span>
+              <div class="c2-panel-titles">
+                <p class="c2-kicker">Sub-committee <span aria-hidden="true">&middot;</span> 09 of 10</p>
+                <h3 class="c2-title">International Relations Committee</h3>
+              </div>
+            </div>
+            <div class="c2-leads c2-leads-2">
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Chair</p>
+                  <p class="c2-name"><span class="c2-rank">G3</span> Aimen Sulaiman Ahmed Al Mawali</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3z"/></svg>
+              </div>
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Co-Chair</p>
+                  <p class="c2-name"><span class="c2-rank">RAID</span> Hussain Mansoor Saif Al Rashdi</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3z"/></svg>
+              </div>
+            </div>
+            <div class="c2-members">
+              <h4 class="c2-members-title">Members</h4>
+              <ul class="c2-grid">
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">NQB</span> Nasser Mohammed Salim Al Mashaykhi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">NQB</span> Mohammed Yahya Mohammed Al Harthi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G5</span> Yasir Rashid Ahmed Al Rubai</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">Mul 1</span> Adnan Al Sawaai</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G6</span> Khalil Yousuf Ahmed Al Aufi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G6</span> Ali Salim Ali Al Jabri</span></li>
+              </ul>
+            </div>
+          </div>
+        </details>
 
-/* ---------- Committee medallion (icon in a gold ring) ---------- */
-.c2-medal{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1px solid var(--border-strong);box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 4px var(--brand-olive-soft);color:var(--brand-olive-press);transition:background-color 200ms var(--ease-out),border-color 200ms var(--ease-out),color 200ms var(--ease-out)}
-.c2-medal svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.c2-medal-lg,
-.c2-item[open]>.c2-summary .c2-medal,
-.c2-tab[aria-selected="true"] .c2-medal{background:linear-gradient(145deg,var(--brand-olive),var(--brand-olive-hover));border-color:var(--brand-olive-hover);box-shadow:inset 0 0 0 3px rgba(255,255,255,.16),0 6px 14px -8px rgba(135,122,11,.7);color:var(--paper)}
-.c2-medal-lg{width:58px;height:58px}
-.c2-medal-lg svg{width:27px;height:27px}
+        <details class="c2-item" id="committee-publicity" data-c2-count="10 members">
+          <summary class="c2-summary">
+            <span class="c2-medal" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 10v4h3l7 4.5v-13l-7 4.5z"/><path d="M7 14.2 8.2 19.5h2.3l-.9-3.7"/><path d="M17 9.5a3.5 3.5 0 0 1 0 5M19.2 7.2a6.8 6.8 0 0 1 0 9.6"/></svg></span>
+            <span class="c2-sum-text">
+              <span class="c2-sum-name">Publicity &amp; Digital Platforms Committee</span>
+              <span class="c2-sum-meta"><span class="c2-sum-role">Chair</span> <span class="c2-sum-person"><span class="c2-rank">RAID</span> Issa Mubarak Mohammed Al Zadjali</span></span>
+            </span>
+            <span class="c2-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="c2-body" id="committee-publicity-panel">
+            <div class="c2-panel-head">
+              <span class="c2-medal c2-medal-lg" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 10v4h3l7 4.5v-13l-7 4.5z"/><path d="M7 14.2 8.2 19.5h2.3l-.9-3.7"/><path d="M17 9.5a3.5 3.5 0 0 1 0 5M19.2 7.2a6.8 6.8 0 0 1 0 9.6"/></svg></span>
+              <div class="c2-panel-titles">
+                <p class="c2-kicker">Sub-committee <span aria-hidden="true">&middot;</span> 10 of 10</p>
+                <h3 class="c2-title">Publicity &amp; Digital Platforms Committee</h3>
+              </div>
+            </div>
+            <div class="c2-leads c2-leads-2">
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Chair</p>
+                  <p class="c2-name"><span class="c2-rank">RAID</span> Issa Mubarak Mohammed Al Zadjali</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 10v4h3l7 4.5v-13l-7 4.5z"/><path d="M7 14.2 8.2 19.5h2.3l-.9-3.7"/><path d="M17 9.5a3.5 3.5 0 0 1 0 5M19.2 7.2a6.8 6.8 0 0 1 0 9.6"/></svg>
+              </div>
+              <div class="c2-lead">
+                <span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span>
+                <div class="c2-lead-text">
+                  <p class="c2-role">Committee Co-Chair</p>
+                  <p class="c2-name"><span class="c2-rank">G4</span> Jaifar Hassan Darwish Al Shizawi</p>
+                </div>
+                <svg class="c2-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 10v4h3l7 4.5v-13l-7 4.5z"/><path d="M7 14.2 8.2 19.5h2.3l-.9-3.7"/><path d="M17 9.5a3.5 3.5 0 0 1 0 5M19.2 7.2a6.8 6.8 0 0 1 0 9.6"/></svg>
+              </div>
+            </div>
+            <div class="c2-members">
+              <h4 class="c2-members-title">Members</h4>
+              <ul class="c2-grid">
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G4</span> Ozear Jamal Hamid Al Zadjali</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G4</span> Suad Abdullah Sulieman Al Fahdi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">NQB</span> Sultan Saeed Mohammed Al Risi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">NQB</span> Khalid Said Nasser Al Hosni</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G5</span> Juhaina Ali Salim Al Yaqoobi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G5</span> Jawaher Saif Hamdan Al Ghaithi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G6</span> Al Muhannad Mahmood Al Busaidi</span></li>
+                <li class="c2-member"><span class="c2-photo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.3 0-9.8 1.7-9.8 4.9v2.5h19.6v-2.5c0-3.2-6.5-4.9-9.8-4.9z"/></svg></span><span class="c2-member-role">Member</span><span class="c2-member-name"><span class="c2-rank">G6</span> Amjaad Saif Hamdan Al Ghaithi</span></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
 
-/* ---------- Accordion items ---------- */
-.c2-item{min-width:0;margin:0 0 10px;background:var(--paper);border:1px solid var(--border);border-radius:var(--radius-card);scroll-margin-top:96px;transition:border-color 200ms var(--ease-out),box-shadow 240ms var(--ease-out)}
-.c2-item:hover{border-color:var(--border-strong)}
-.c2-item[open]{border-color:var(--brand-sand);box-shadow:var(--shadow-lift)}
-.c2-summary{display:flex;align-items:center;gap:16px;padding:16px 20px;list-style:none;cursor:pointer;border-radius:inherit}
-.c2-summary::-webkit-details-marker{display:none}
-.c2-summary::marker{content:""}
-.c2-summary:focus-visible{outline:2px solid var(--brand-olive);outline-offset:-3px}
-.c2-item[open]>.c2-summary{background:linear-gradient(90deg,var(--brand-olive-soft),var(--paper) 80%);border-radius:var(--radius-card) var(--radius-card) 0 0;box-shadow:inset 3px 0 0 var(--brand-olive)}
-.c2-sum-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
-.c2-sum-name{font-family:var(--font-display);font-size:18px;line-height:1.3;color:var(--fg1);overflow-wrap:anywhere;transition:color 200ms var(--ease-out)}
-.c2-summary:hover .c2-sum-name{color:var(--brand-olive-press)}
-.c2-sum-meta{font-size:14.5px;line-height:1.45;color:var(--fg2);overflow-wrap:anywhere}
-.c2-sum-meta.c2-is-tba-text{font-style:italic;color:var(--fg3)}
-.c2-sum-person{display:inline-block;max-width:100%}
-.c2-sum-role{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brand-olive-press)}
-.c2-sum-role::after{content:"";display:inline-block;width:14px;height:1px;margin:0 2px 0 8px;vertical-align:middle;background:var(--brand-sand)}
-.c2-toggle{flex:none;position:relative;width:30px;height:30px;border-radius:50%;border:1px solid var(--border-strong);color:var(--fg2);transition:transform 240ms var(--ease-out),background-color 200ms var(--ease-out),border-color 200ms var(--ease-out),color 200ms var(--ease-out)}
-.c2-toggle::before,.c2-toggle::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
-.c2-toggle::after{transform:translate(-50%,-50%) rotate(90deg)}
-.c2-summary:hover .c2-toggle{border-color:var(--brand-olive);color:var(--brand-olive-press)}
-.c2-item[open]>.c2-summary .c2-toggle{transform:rotate(45deg);background:var(--brand-olive);border-color:var(--brand-olive);color:var(--paper)}
-
-/* ---------- Committee panel (shared by accordion and tabs) ---------- */
-.c2-body{container:c2-panel/inline-size;padding:24px 24px 26px;border-top:1px solid var(--border)}
-.c2-body:focus-visible{outline:2px solid var(--focus-ring);outline-offset:-6px}
-.c2-panel-head{position:relative;display:flex;align-items:center;gap:18px;margin:0 0 26px;padding-bottom:20px;border-bottom:1px solid var(--border)}
-.c2-panel-head::after{content:"";position:absolute;left:0;bottom:-2px;width:64px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--brand-olive),var(--brand-sand))}
-.c2-panel-titles{flex:1;min-width:0}
-.c2-kicker{margin:0 0 4px;font-size:12px;font-weight:700;letter-spacing:.18em;line-height:1.4;text-transform:uppercase;color:var(--brand-olive-press)}
-.c2-title{margin:0;font-size:clamp(22px,2.3vw,27px);line-height:1.2;color:var(--fg1);overflow-wrap:anywhere}
-/* In the accordion the summary already names the committee: keep the heading for screen readers only */
-.c2-explorer:not(.c2-is-tabs) .c2-panel-head{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
-
-/* Profile photo frame. A real photo later: <img src="images/people/<id>.webp" alt=""> inside the same span */
-.c2-photo{flex:none;position:relative;display:flex;align-items:flex-end;justify-content:center;width:64px;height:64px;overflow:hidden;border-radius:50%;border:3px solid var(--paper);background:linear-gradient(165deg,var(--paper) 10%,var(--brand-olive-soft) 90%);box-shadow:0 0 0 1.5px var(--brand-olive),0 8px 18px -10px rgba(135,122,11,.55);color:var(--brand-sand)}
-.c2-photo svg{display:block;width:82%;height:82%;margin-bottom:-5%;fill:currentColor}
-.c2-photo img{display:block;width:100%;height:100%;object-fit:cover}
-.c2-is-tba .c2-photo{border:1.5px dashed var(--border-strong);background:var(--paper-2);box-shadow:none;color:var(--border)}
-
-/* Rank / grade prefix, shown verbatim (dark text in a sand frame: gold at 11px would fall below 4.5:1) */
-.c2-rank{display:inline-block;margin-right:.3em;padding:1px 6px 0;border:1px solid var(--brand-sand);border-radius:3px;background:var(--paper);font-family:var(--font-body);font-size:11px;font-weight:700;font-style:normal;letter-spacing:.12em;line-height:1.5;vertical-align:middle;color:var(--fg2);white-space:nowrap}
-
-/* Chair spotlight */
-.c2-leads{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin:0 0 28px}
-.c2-lead{position:relative;overflow:hidden;display:flex;align-items:center;gap:18px 24px;min-width:0;padding:24px 28px;border:1px solid var(--brand-sand);border-radius:var(--radius-card);background:linear-gradient(115deg,var(--brand-olive-soft),var(--paper) 72%);box-shadow:inset 0 0 0 5px rgba(255,255,255,.75),inset 0 0 0 6px rgba(188,169,16,.22)}
-.c2-lead .c2-photo{width:100px;height:100px;border-width:4px;box-shadow:0 0 0 2px var(--brand-olive),0 12px 24px -12px rgba(135,122,11,.6)}
-.c2-lead-text{position:relative;z-index:1;flex:1;min-width:0}
-.c2-role{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:var(--brand-olive-press)}
-.c2-name{margin:0;font-family:var(--font-display);font-size:24px;line-height:1.25;color:var(--fg1);overflow-wrap:anywhere}
-.c2-watermark{position:absolute;right:14px;bottom:-26px;width:136px;height:136px;fill:none;stroke:var(--brand-olive);stroke-width:.9;stroke-linecap:round;stroke-linejoin:round;opacity:.13;pointer-events:none}
-.c2-lead.c2-is-tba{background:var(--paper-2);border:1px dashed var(--border-strong);box-shadow:none}
-.c2-lead.c2-is-tba .c2-photo{border-width:1.5px;box-shadow:none}
-.c2-lead.c2-is-tba .c2-role{color:var(--fg3)}
-.c2-lead.c2-is-tba .c2-name{font-family:var(--font-body);font-size:19px;font-style:italic;color:var(--fg3)}
-.c2-lead.c2-is-tba .c2-watermark{stroke:var(--fg3);opacity:.08}
-
-/* Members */
-.c2-members-title{display:flex;align-items:center;gap:14px;margin:0 0 14px;font-family:var(--font-body);font-size:12.5px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:var(--fg2)}
-.c2-members-title::after{content:"";flex:1;height:1px;background:var(--border)}
-.c2-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
-.c2-member{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0;margin:0;padding:18px 10px 16px;text-align:center;background:var(--paper);border:1px solid var(--border);border-radius:var(--radius-card);transition:border-color 200ms var(--ease-out),box-shadow 240ms var(--ease-out)}
-.c2-member:not(.c2-is-tba):hover{border-color:var(--brand-sand);box-shadow:var(--shadow-lift)}
-.c2-member .c2-photo{width:62px;height:62px;margin-bottom:10px}
-.c2-member-role{font-size:11px;font-weight:700;letter-spacing:.18em;line-height:1.5;text-transform:uppercase;color:var(--brand-olive-press)}
-.c2-member-name{max-width:100%;font-size:15.5px;font-weight:700;line-height:1.35;color:var(--fg1);overflow-wrap:anywhere}
-.c2-member-unit{max-width:100%;font-size:13.5px;font-style:italic;line-height:1.4;color:var(--fg3);overflow-wrap:anywhere}
-.c2-member.c2-is-tba{background:var(--paper-2);border:1px dashed var(--border-strong)}
-.c2-member.c2-is-tba .c2-member-role{color:var(--fg3)}
-.c2-member.c2-is-tba .c2-member-name{font-size:14.5px;font-weight:400;font-style:italic;color:var(--fg3)}
-.c2-note{display:flex;align-items:center;gap:12px;margin:22px 0 0;font-size:14.5px;font-style:italic;line-height:1.5;color:var(--fg3)}
-.c2-note::before{content:"";flex:none;width:22px;height:1px;background:var(--brand-olive)}
-
-/* Panel width adaptations (container queries on .c2-body; the 2-column grid above is the fallback) */
-@container c2-panel (min-width:500px){
-  .c2-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
-}
-@container c2-panel (min-width:600px){
-  .c2-leads-2{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .c2-leads-2 .c2-lead{flex-direction:column;gap:14px;padding:26px 20px 24px;text-align:center}
-  .c2-leads-2 .c2-lead .c2-photo{width:96px;height:96px}
-  .c2-leads-2 .c2-name{font-size:22px}
-  .c2-leads-2 .c2-watermark{top:-26px;right:-26px;bottom:auto;width:120px;height:120px}
-}
-@container c2-panel (max-width:440px){
-  .c2-lead{flex-direction:column;gap:14px;padding:24px 18px 22px;text-align:center}
-  .c2-lead .c2-photo{width:92px;height:92px}
-  .c2-name{font-size:21px}
-  .c2-watermark{top:-26px;right:-30px;bottom:auto;width:120px;height:120px}
-}
-
-/* ---------- Tabs (881px and up; .c2-is-tabs is set by C2.js) ---------- */
-.c2-tablist[hidden]{display:none}
-.c2-explorer.c2-is-tabs{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);grid-template-rows:1fr auto;background:var(--paper);border:1px solid var(--border);border-top:3px solid var(--brand-olive);border-radius:var(--radius-card);box-shadow:var(--shadow-lift);overflow:hidden}
-.c2-is-tabs>.c2-tools,.c2-is-tabs>.c2-group{display:none}
-.c2-is-tabs .c2-tablist{grid-column:1;grid-row:1/span 2;display:flex;flex-direction:column;min-width:0;padding:8px 0 16px;background:var(--paper-2);border-right:1px solid var(--border)}
-.c2-tabgroup{display:flex;align-items:center;gap:10px;margin:0;padding:18px 22px 8px 22px;font-size:11.5px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:var(--brand-olive-press)}
-.c2-tabgroup::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--border-strong),transparent)}
-.c2-tab{position:relative;display:flex;align-items:center;gap:14px;min-width:0;margin:0;padding:10px 20px 10px 19px;text-align:left;font:inherit;color:var(--fg2);background:none;border:0;border-left:3px solid transparent;cursor:pointer;transition:background-color 180ms var(--ease-out),color 180ms var(--ease-out)}
-.c2-tab .c2-medal{width:38px;height:38px}
-.c2-tab .c2-medal svg{width:19px;height:19px}
-.c2-tab-name{flex:1;min-width:0;font-size:15px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
-.c2-tab-count{flex:none;min-width:26px;padding:1px 8px;border:1px solid var(--border-strong);border-radius:999px;background:var(--paper);font-size:12px;font-weight:700;line-height:1.5;text-align:center;color:var(--fg2)}
-.c2-tab-count.c2-is-tba{border-style:dashed;font-size:10.5px;letter-spacing:.12em;line-height:1.75;color:var(--fg3)}
-.c2-tab:hover{color:var(--fg1);background:rgba(255,255,255,.7)}
-.c2-tab:hover .c2-medal{border-color:var(--brand-olive)}
-.c2-tab:focus-visible{outline:2px solid var(--brand-olive);outline-offset:-3px}
-.c2-tab[aria-selected="true"]{margin-right:-1px;color:var(--fg1);background:var(--paper);border-left-color:var(--brand-olive);box-shadow:0 -1px 0 var(--border),0 1px 0 var(--border);z-index:1}
-.c2-tab[aria-selected="true"] .c2-tab-count{border-color:var(--brand-sand);background:var(--brand-olive-soft);color:var(--brand-olive-press)}
-.c2-is-tabs .c2-item{grid-column:2;grid-row:1;align-self:start;min-width:0;margin:0;background:none;border:0;border-radius:0;box-shadow:none}
-.c2-is-tabs .c2-item:not(.c2-is-active){display:none}
-.c2-is-tabs .c2-summary{display:none}
-.c2-is-tabs .c2-body{padding:34px 40px 30px;border-top:0}
-
-/* Previous / next committee (built by C2.js, tabs mode only) */
-.c2-pager{grid-column:2;grid-row:2;display:flex;gap:16px;margin:0 40px;padding:16px 0 22px;border-top:1px solid var(--border)}
-.c2-pager[hidden],.c2-pager-btn[hidden]{display:none}
-.c2-pager-btn{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:center;max-width:48%;margin:0;padding:8px 12px;text-align:left;font:inherit;color:var(--fg1);background:none;border:1px solid transparent;border-radius:var(--radius-btn);cursor:pointer;transition:border-color 160ms var(--ease-out),background-color 160ms var(--ease-out)}
-.c2-pager-next{margin-left:auto;grid-template-columns:minmax(0,1fr) auto;text-align:right}
-.c2-pager-arrow{grid-row:1/span 2;font-size:18px;line-height:1;color:var(--brand-olive);transition:transform 200ms var(--ease-out)}
-.c2-pager-next .c2-pager-arrow{grid-column:2}
-.c2-pager-dir{font-size:11px;font-weight:700;letter-spacing:.18em;line-height:1.5;text-transform:uppercase;color:var(--fg3)}
-.c2-pager-name{font-size:14.5px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
-.c2-pager-btn:hover{border-color:var(--border);background:var(--paper-2)}
-.c2-pager-btn:hover .c2-pager-name{color:var(--brand-olive-press)}
-.c2-pager-prev:hover .c2-pager-arrow{transform:translateX(-3px)}
-.c2-pager-next:hover .c2-pager-arrow{transform:translateX(3px)}
-.c2-pager-btn:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
-
-@media (max-width:1100px){
-  .c2-explorer.c2-is-tabs{grid-template-columns:minmax(0,300px) minmax(0,1fr)}
-  .c2-tab{gap:12px;padding:9px 14px 9px 15px}
-  .c2-tab .c2-medal{width:32px;height:32px}
-  .c2-tab .c2-medal svg{width:17px;height:17px}
-  .c2-tab-name{font-size:14.5px}
-  .c2-tabgroup{padding-left:18px;padding-right:18px}
-  .c2-is-tabs .c2-body{padding:28px 28px 26px}
-  .c2-pager{margin:0 28px}
-}
-
-/* ---------- Small screens (accordion) ---------- */
-@media (max-width:560px){
-  .c2-summary{gap:12px;padding:14px 14px}
-  .c2-medal{width:38px;height:38px}
-  .c2-medal svg{width:19px;height:19px}
-  .c2-sum-name{font-size:16.5px}
-  .c2-sum-meta{font-size:13.5px}
-  .c2-sum-role{display:block;margin-top:2px}
-  .c2-sum-role::after{display:none}
-  .c2-toggle{width:28px;height:28px}
-  .c2-body{padding:18px 14px 20px}
-  .c2-member{padding:16px 8px 14px}
-  .c2-member .c2-photo{width:54px;height:54px}
-}
-
-/* ---------- Motion ---------- */
-@keyframes c2-rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:no-preference){
-  .c2-is-tabs .c2-is-active .c2-body,
-  .c2-item[open]:not(.c2-is-active) .c2-body{animation:c2-rise 280ms var(--ease-out) both}
-}
-@media (prefers-reduced-motion:reduce){
-  .c2-item,.c2-medal,.c2-toggle,.c2-sum-name,.c2-tab,.c2-member,.c2-expand,.c2-pager-btn,.c2-pager-arrow{transition:none}
-}
-
-/* ---------- Print: show every committee as an open list ---------- */
-@media print{
-  .c2-explorer.c2-is-tabs{display:block;border:0;box-shadow:none}
-  .c2-tablist,.c2-tools,.c2-toggle,.c2-pager{display:none!important}
-  .c2-is-tabs .c2-summary{display:flex}
-  .c2-is-tabs .c2-item:not(.c2-is-active){display:block}
-  .c2-item{break-inside:avoid;box-shadow:none}
-}
+<footer class="site-footer"><div class="wrap">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="images/logo-mtc.png" alt="" width="56" height="56">
+      <div>
+        <h4 data-conf="shortName">ICEAST 2027</h4>
+        <p>International Conference on Engineering Advancements, Science and Technology. Organized by the Military Technological College, Ministry of Defence, Sultanate of Oman.</p>
+      </div>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="conferences.html">Conferences</a></li>
+        <li><a href="call-for-papers.html">Call for Papers</a></li>
+        <li><a href="important-dates.html">Important Dates</a></li>
+        <li><a href="committees.html">Committees</a></li>
+        <li><a href="venue.html">Venue</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a data-conf-mailto href="mailto:iceast@mtc.edu.om">iceast@mtc.edu.om</a></li>
+        <li>Military Technological College</li>
+        <li>Muscat, Sultanate of Oman</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span data-year>2026</span> Military Technological College · Ministry of Defence, Sultanate of Oman</span>
+    <span data-conf="datesLong">31 October – 4 November 2027</span>
+  </div>
+</div></footer>
+<nav class="quick-dock" aria-label="Quick links" data-quick-dock>
+  <a href="mailto:iceast@mtc.edu.om" data-qc-mail><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><span class="qd-label">Email us</span></a>
+  <a href="#" data-qc-tel data-qc-phone hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 3.5 9 3l1.6 4-2 1.3a11 11 0 0 0 5.1 5.1l1.3-2 4 1.6-.5 2.4a2 2 0 0 1-2 1.6A15 15 0 0 1 5 5.5a2 2 0 0 1 1.6-2z"/></svg><span class="qd-label">Call us</span></a>
+  <a href="call-for-papers.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg><span class="qd-label">Call for Papers</span></a>
+  <a href="important-dates.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><span class="qd-label">Important Dates</span></a>
+  <a href="venue.html#location"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="qd-label">Find the Venue</span></a>
+</nav>
+<script src="js/conference-data.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/committees.js" defer></script>
+</body>
+</html>
